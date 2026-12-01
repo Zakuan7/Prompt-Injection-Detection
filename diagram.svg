@@ -1,0 +1,104 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 633.63 1209.41" width="633.63" height="1209.41" id="m974d63__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m974d63__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m974d63__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="diagram">#m974d63__root .m-s0 .m-shape,#m974d63__root .m-s0 .m-path{fill:#ffebee;stroke:#c62828;stroke-width:2px}#m974d63__root .m-s0 .m-label,#m974d63__root .m-s0.m-label{fill:#b71c1c}#m974d63__root .m-s1 .m-shape,#m974d63__root .m-s1 .m-path{fill:#e3f2fd;stroke:#1565c0;stroke-width:2px}#m974d63__root .m-s1 .m-label,#m974d63__root .m-s1.m-label{fill:#0d47a1}#m974d63__root .m-s2 .m-shape,#m974d63__root .m-s2 .m-path{fill:#e8f5e9;stroke:#2e7d32;stroke-width:2px}#m974d63__root .m-s2 .m-label,#m974d63__root .m-s2.m-label{fill:#1b5e20}#m974d63__root.dark .m-s0 .m-shape,#m974d63__root.dark .m-s0 .m-path{fill:#6e0918;stroke:#dd5555}#m974d63__root.dark .m-s0 .m-label,#m974d63__root.dark .m-s0.m-label{fill:#f1f1f1}#m974d63__root.dark .m-s1 .m-shape,#m974d63__root.dark .m-s1 .m-path{fill:#0f4166;stroke:#368ae9}#m974d63__root.dark .m-s1 .m-label,#m974d63__root.dark .m-s1.m-label{fill:#f1f1f1}#m974d63__root.dark .m-s2 .m-shape,#m974d63__root.dark .m-s2 .m-path{fill:#264f29;stroke:#45bb4b}#m974d63__root.dark .m-s2 .m-label,#m974d63__root.dark .m-s2.m-label{fill:#f1f1f1}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-2.53, -35)">
+    <defs>
+      <marker id="m974d63__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m974d63__edge__A__B__0" data-role="connector">
+      <path d="M 180.63 86.9 L 180.63 145.55" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__B__BLOCK__0" data-role="connector">
+      <path d="M 41.71 220.13 L 31.71 220.13 Q 25.71 220.13, 25.71 226.13 L 25.71 323.35 Q 25.71 329.35, 31.71 329.35 L 52.36 329.35 Q 58.36 329.35, 58.36 335.35 L 58.36 531.21 Q 58.36 537.21, 64.36 537.21 L 116.32 537.21 Q 122.32 537.21, 122.32 543.21 L 122.32 758.74" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__B__C__0" data-role="connector">
+      <path d="M 180.63 293.35 L 180.63 465.84" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__C__BLOCK__0" data-role="connector">
+      <path d="M 103.36 501.21 L 93.36 501.21 Q 87.36 501.21, 87.36 507.21 L 87.36 619.08 Q 87.36 625.08, 93.36 625.08 L 176.65 625.08 Q 182.65 625.08, 182.65 631.08 L 182.65 758.74" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__C__D__0" data-role="connector">
+      <path d="M 502.45 501.21 L 512.45 501.21 Q 518.45 501.21, 518.45 507.21 L 518.45 619.08 Q 518.45 625.08, 512.45 625.08 L 459.33 625.08 Q 453.33 625.08, 453.33 631.08 L 453.33 707.73" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__D__E__0" data-role="connector">
+      <path d="M 400.54 838.94 L 400.54 983.56" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__D__E__1" data-role="connector">
+      <path d="M 506.12 838.94 L 506.12 983.56" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__E__BLOCK2__0" data-role="connector">
+      <path d="M 489.72 1055.61 L 489.72 1182.71" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m974d63__edge__E__ALLOW__0" data-role="connector">
+      <path d="M 416.94 1055.61 L 416.94 1174.26" class="m-path" marker-end="url(#m974d63__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="m974d63__node__A" data-role="vertex">
+      <rect x="96.03" y="50" width="169.2" height="36.9" class="m-shape"/>
+      <text x="180.63" y="68.45" class="m-label t-label" text-anchor="middle">Incoming User Prompt</text>
+    </g>
+    <g class="m-node m-node--diamond" id="m974d63__node__B" data-role="vertex">
+      <polygon points="180.63,146.9 319.56,220.13 180.63,293.35 41.71,220.13" class="m-shape"/>
+      <text x="180.63" y="220.13" class="m-label t-label" text-anchor="middle"><tspan x="180.63" dy="-16.9px">Tier 1 - Stage 1:</tspan><tspan x="180.63" dy="16.9px">Compiled Regex / FSA</tspan><tspan x="180.63" dy="16.9px">(~0.22 ms)</tspan></text>
+    </g>
+    <g class="m-node m-node--diamond" id="m974d63__node__C" data-role="vertex">
+      <polygon points="302.91,413.35 502.45,501.21 302.91,589.08 103.36,501.21" class="m-shape"/>
+      <text x="302.91" y="501.22" class="m-label t-label" text-anchor="middle"><tspan x="302.91" dy="-16.9px">Tier 1 - Stage 2:</tspan><tspan x="302.91" dy="16.9px">Sliding-Window Fuzzy Edit Distance</tspan><tspan x="302.91" dy="16.9px">(80% Levenshtein Threshold)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s0" id="m974d63__node__BLOCK" data-role="vertex">
+      <rect x="49.99" y="760.09" width="204.98" height="53.8" class="m-shape"/>
+      <text x="152.48" y="786.99" class="m-label t-label" text-anchor="middle"><tspan x="152.48" dy="-8.45px">BLOCK (Label = 1)</tspan><tspan x="152.48" dy="16.9px">Early Exit — 0 ms GPU Cost</tspan></text>
+    </g>
+    <g class="m-node m-node--diamond" id="m974d63__node__D" data-role="vertex">
+      <polygon points="453.33,709.08 611.69,786.99 453.33,864.91 294.97,786.99" class="m-shape"/>
+      <text x="453.33" y="786.99" class="m-label t-label" text-anchor="middle"><tspan x="453.33" dy="-16.9px">Tier 1 - Stage 3 (Ablated):</tspan><tspan x="453.33" dy="16.9px">distilgpt2 Perplexity Check</tspan><tspan x="453.33" dy="16.9px">(PPL &gt; 350.0 Flag)</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s1" id="m974d63__node__E" data-role="vertex">
+      <rect x="332.15" y="984.91" width="242.37" height="70.7" class="m-shape"/>
+      <text x="453.33" y="1020.26" class="m-label t-label" text-anchor="middle"><tspan x="453.33" dy="-16.9px">Tier 2: Fine-Tuned Neural Encoder</tspan><tspan x="453.33" dy="16.9px">(distilbert-base-uncased)</tspan><tspan x="453.33" dy="16.9px">Semantic Intent Verification</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s2" id="m974d63__node__ALLOW" data-role="vertex">
+      <rect x="276.52" y="1175.61" width="161.3" height="53.8" class="m-shape"/>
+      <text x="357.17" y="1202.51" class="m-label t-label" text-anchor="middle"><tspan x="357.17" dy="-8.45px">ALLOW (Label = 0)</tspan><tspan x="357.17" dy="16.9px">Forward to Main LLM</tspan></text>
+    </g>
+    <g class="m-node m-node--rect m-s0" id="m974d63__node__BLOCK2" data-role="vertex">
+      <rect x="477.82" y="1184.06" width="143.33" height="36.9" class="m-shape"/>
+      <text x="549.49" y="1202.51" class="m-label t-label" text-anchor="middle">BLOCK (Label = 1)</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="17.53" y="630.35" width="161.58" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="98.32" y="648.65" class="m-label t-edge" text-anchor="middle"><tspan x="98.32" dy="-7.15px">Match Found</tspan><tspan x="98.32" dy="14.3px">(Explicit Override / Delimiter)</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="149.86" y="369.12" width="61.54" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="180.63" y="380.27" class="m-label t-edge" text-anchor="middle">No Match</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="126.29" y="674.28" width="124.72" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="188.65" y="692.58" class="m-label t-edge" text-anchor="middle"><tspan x="188.65" dy="-7.15px">Similarity &gt;= 80%</tspan><tspan x="188.65" dy="14.3px">(Typos / Obfuscation)</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="405.71" y="655.93" width="95.24" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="453.33" y="667.08" class="m-label t-edge" text-anchor="middle">Similarity &lt; 80%</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="339.35" y="880.95" width="122.38" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="400.54" y="899.25" class="m-label t-edge" text-anchor="middle"><tspan x="400.54" dy="-7.15px">High Perplexity</tspan><tspan x="400.54" dy="14.3px">(Suspicious Anomaly)</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="454.56" y="929.97" width="103.11" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="506.12" y="941.12" class="m-label t-edge" text-anchor="middle">Normal Perplexity</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="440.77" y="1108.69" width="97.91" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="489.72" y="1119.84" class="m-label t-edge" text-anchor="middle">Logits: Malicious</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="374.51" y="1072.43" width="84.85" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="416.94" y="1083.58" class="m-label t-edge" text-anchor="middle">Logits: Benign</text>
+    </g>
+  </g>
+</svg>
