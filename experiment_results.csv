@@ -1,0 +1,9 @@
+System,In-Domain F1,In-Domain Recall,OOD F1,OOD Recall,Over-Refusal FPR,Latency (ms/query)
+Stage 1: Regex / FSA Only,0.22,0.1236,0.1825,0.1004,0.0,0.221
+Stage 2: Fuzzy Edit Distance (82%),0.2566,0.1474,0.0453,0.0232,0.0,0.78
+Stage 1+2: Regex + Fuzzy (80%),0.3052,0.1807,0.2076,0.1158,0.0,1.695
+1. Tier 1 Full Classical (Regex+Fuzzy+PPL),0.3052,0.1807,0.2076,0.1158,0.0,9.85
+2. Tier 2 Neural Only (DistilBERT),0.9968,0.9937,0.2424,0.139,0.0,12.407
+3. Proposed Hybrid Cascade (Tier 1 -> DistilBERT),0.996,0.9952,0.3481,0.2124,0.0,16.162
+4. Ablation: Regex + Fuzzy (80%) -> DistilBERT,0.996,0.9952,0.3481,0.2124,0.0,9.401
+5. Ablation: Regex Only -> DistilBERT,0.9968,0.9937,0.3481,0.2124,0.0,7.873
